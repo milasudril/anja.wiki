@@ -18,6 +18,7 @@ If both LOOP and SUSTAIN, stop on next keystroke
 
 ## Session properties:
  * Master output level
+ * Record directory
  * State flags:
   - ONLINE
   - RECORD
