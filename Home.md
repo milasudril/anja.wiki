@@ -1,6 +1,7 @@
 # Welcome to the anja wiki!
 
 ## Properties of a key:
+* MIDI note number
 * Scancode
 * Filename
 * Description
