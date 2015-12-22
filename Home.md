@@ -1,4 +1,4 @@
-# Welcome to the anja wiki!
+# Anja Wiki
 
 ## Properties of a key:
 * MIDI note number
