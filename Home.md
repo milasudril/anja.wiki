@@ -9,7 +9,7 @@ There are 128 slots. They are mapped to keyboard scancode and MIDI note number t
 * A key label derived from the description
 * Playback start
 * Playback stop
-* Playback gain (Implemented but not wired to GUI)
+* Playback gain
 * Playback gain standard deviation (TODO: What random distribution should be used to vary gain)
 * Sample rate (TODO: Varying playback speed/sample rate has low prio. Currently, every clip is rendered using the same sample rate as the audio engine)
 * Playback bus (TODO)
