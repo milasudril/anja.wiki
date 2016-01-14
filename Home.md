@@ -17,7 +17,7 @@ There are 128 slots. They are mapped to keyboard scancode and MIDI note number t
  - LOOP 0x1
  - SUSTAIN 0x2
  - READONLY 0x4
- - SET_GAIN_ON_LOOP 0x8
+ - GAIN_ONLOOP_SET 0x8
 
 If both LOOP and SUSTAIN, stop on next keystroke or by fade out command.
 
