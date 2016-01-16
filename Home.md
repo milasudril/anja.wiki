@@ -30,7 +30,7 @@ There are 16 channels corresponding to the MIDI channels. A channel has
 
 When output level has become less than a certain value during fade-out, all tracks on that channel is stopped and playback gain is restored.
 
-## Session properties:
+## Session properties
  * Maps between Slots and MIDI keys and keyboard scancodes.
  * All waveform data (Loaded from slots)
  * Current keyboard layout (Loaded from slots)
@@ -42,3 +42,7 @@ When output level has become less than a certain value during fade-out, all trac
   - current slot
   - ONLINE (This is managed by a pointer to an AudioConnection object)
   - RECORD_MODE (TODO: low priority)
+
+## Tests
+ * The program must run 6h without loosing sync
+ * The program must not leak data during operation
