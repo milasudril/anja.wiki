@@ -12,7 +12,7 @@ There are 128 slots. They are mapped to keyboard scancode and MIDI note number t
 * Playback gain in dB
 * Playback gain randomness (Uniform distributed value added to playback gain in dB)
 * Sample rate (TODO: Varying playback speed/sample rate has low prio. Currently, every clip is rendered using the same sample rate as the audio engine)
-* Playback channel (TODO)
+* Playback channel
 * Flags:
  - LOOP 0x1
  - SUSTAIN 0x2
@@ -26,7 +26,7 @@ If both LOOP and SUSTAIN, stop on next keystroke or by fade out command.
 There are 16 channels corresponding to the MIDI channels. A channel has
 
  * Regular playback gain
- * Fade-out time
+ * Fade-out time (TODO)
 
 When output level has become less than a certain value during fade-out, all tracks on that channel is stopped and playback gain is restored.
 
