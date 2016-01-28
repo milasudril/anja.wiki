@@ -26,7 +26,7 @@ If both LOOP and SUSTAIN, stop on next keystroke or by fade out command.
 There are 16 channels corresponding to the MIDI channels. A channel has
 
  * Regular playback gain
- * Fade-out time (TODO)
+ * Fade-out time
 
 When output level has become less than a certain value during fade-out, all tracks on that channel is stopped and playback gain is restored.
 
