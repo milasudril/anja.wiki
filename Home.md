@@ -11,7 +11,7 @@ In addition to identification properties, playback gain and options can be adjus
 
 The loop option lets the waveform play as long as the corresponding key is down. In sustain mode, playback is not stopped until the waveform has been completely played. If booth Loop and Sustain is enabled, playback will be stopped after the last loop (after the key has been released) has been completed.
 
-Each waveform slot is mapped to one of 16 playback channels. The properties of playback channels are reached through the Channel mixer panel. From there it is possible to adjust the channel gain, and the time it takes to fade the channel. Channel fade is triggered by ArrowKey + Fx, where x is the channel number. ArrowLeft/Right mutes/unmutes the channel. ArrowDown/Up fades in/out the channel. After fade out/in, the channel is muted/unmuted.
+Each waveform slot is mapped to one of 16 playback channels. The properties of playback channels are reached through the Channel mixer panel. From there it is possible to adjust the channel gain, and the time it takes to fade the channel. Channel fade is triggered by ArrowKey + Function key x, where x is the channel number. ArrowLeft/Right mutes/unmutes the channel. ArrowDown/Up fades in/out the channel. After fade out/in, the channel is muted/unmuted.
 
 ## Properties of a slot
 There are 128 slots. They are mapped to keyboard scancode and MIDI note number through look-up tables. A slot contains
