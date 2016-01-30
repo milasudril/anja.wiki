@@ -1,7 +1,7 @@
 # Anja Wiki
 
 ## A short users guide
-The main interface of Anja is the Keyboard View, which shows the keyboard typing area, and (TODO) the 12 function keys. By clicking on a typing key, a corresponding Waveform slot is shown. Then a wave file can be loaded and associated with that key. Supported file formats are those supported by `libsndfile`. A Waveform slot has a description and a color, both shown in the keyboard view on the corresponding key.
+The main interface of Anja is the Keyboard View, which shows the keyboard typing area, and the 12 function keys. By clicking on a typing key, a corresponding Waveform slot is shown. Then a wave file can be loaded and associated with that key. Supported file formats are those supported by `libsndfile`. A Waveform slot has a description and a color, both shown in the keyboard view on the corresponding key.
 
 In addition to identification properties, playback gain and options can be adjusted. The playback options are
  * Loop
