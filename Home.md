@@ -6,7 +6,7 @@ The main interface of Anja is the Keyboard View, which shows the keyboard typing
 In addition to identification properties, playback gain and options can be adjusted. The playback options are
  * Loop
  * Sustain
- * (TODO) Readonly
+ * Readonly
  * Set gain on loop
 
 The loop option lets the waveform play as long as the corresponding key is down. In sustain mode, playback is not stopped until the waveform has been completely played. If booth Loop and Sustain is enabled, playback will be stopped after the last loop (after the key has been released) has been completed.
@@ -44,17 +44,16 @@ There are 16 channels corresponding to the MIDI channels. A channel has
 When output level has become less than a certain value during fade-out, all tracks on that channel is stopped and playback gain is restored.
 
 ## Session properties
- * Maps between Slots and MIDI keys and keyboard scancodes.
+ * Maps between Slots and keyboard scancodes.
  * All waveform data (Loaded from slots)
  * Current keyboard layout (Loaded from slots)
  * Session filename (Not stored in session file)
  * Session directory (Not stored in session file)
  * Session title (This is used to identify Anja in the JACK patchbay)
- * Master output level (TODO)
+ * Master output level
  * States:
   - current slot
   - ONLINE (This is managed by a pointer to an AudioConnection object)
-  - RECORD_MODE (TODO: low priority)
 
 ## Tests
  * The program must run 6h without loosing sync
